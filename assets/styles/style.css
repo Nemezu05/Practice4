@@ -1,0 +1,217 @@
+.me-2{
+    height: 40px;
+}
+.register-btn {
+  border: 2px solid rgb(209, 209, 209);        
+  padding: 6px 16px;
+  border-radius: 6px;
+  background-color: rgb(255, 255, 255);        
+  color: rgb(0, 0, 0);                         
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.register-btn:hover {
+  border-color: rgb(187, 187, 187);            
+  background-color:purple;       
+  color: white;
+  text-decoration: none;
+}
+.register-btn:hover i,
+.register-btn:hover span { 
+  color: white; 
+}
+#navbarNav{
+    gap: 30px;
+}
+.nav-item a{
+    gap: 30px;
+}
+.navbar-nav {
+  display: flex;
+  gap: 30px; 
+}
+.hero-section {
+  position: relative;
+  background-image: url(../images/backdrop1.png);
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+}
+ 
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(139, 74, 139, 0.5); 
+  z-index: 1;
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+  padding: 8rem;
+  margin-left: 0.1rem;
+}
+.card p{
+  font-size: 20px;
+  font-weight: bold;
+}
+.card{
+  transition: transform 0.4s;
+  margin-top: 45px;
+}
+.card:hover{
+  transform: scale(1.05);
+  cursor: pointer;
+}
+#image1{
+    height: 200px;
+    width: 350px;
+}
+#image2{
+    height: 200px;
+    width: 350px;
+}
+#image3{
+    height: 300px;
+    width: 350px;
+}
+
+#button{
+width: 150px;
+background-color: rgb(207, 239, 250);
+padding: 15px;
+}
+#button:hover{
+  background-color: rgb(81, 2, 81);
+  color: whitesmoke;
+}
+.first{
+  display: flex;
+  gap: 200px;
+}
+.second{
+  display:flex;
+  gap: 8px;
+}
+.second p{
+  font-size: 14px;
+  font-weight: normal;
+  margin-top: -2px;
+}
+.third{
+  display:flex;
+  gap: 8px;
+}
+.third p{
+  font-size: 14px;
+  font-weight: normal;
+  margin-top: -2px;
+}
+.fourth{
+  display: flex;
+  gap: 200px;
+}
+.fifth{
+  display: flex;
+  gap: 8px;
+}
+.fifth p{
+  font-size: 14px;
+  font-weight:normal;
+  margin-top:-2px;
+}
+.sixth{
+  display: flex;
+  gap: 200px;
+}
+.seven{
+  display: flex;
+  gap: 8px;
+}
+.seven p{
+  font-size: 14px;
+  font-weight:normal;
+  margin-top: -2px;
+}
+.eight{
+  display:flex;
+  gap: 200px;
+}
+.nine{
+  display: flex;
+  gap: 100px;
+}
+.step-circle {
+  width: 50px;  
+  height: 50px;
+  border-radius: 50%;
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+  }
+  .step-text {
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+  color: rgb(11, 12, 42);
+  }
+  #image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+@media (max-width: 768px) {
+  .first,
+  .fourth,
+  .sixth,
+  .eight,
+  .nine {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .second,
+  .third,
+  .fifth,
+  .seven {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  #image1,
+  #image2,
+  #image3 {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-section .container {
+    padding: 2rem;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+.footer a{
+text-decoration: none;
+color: white;
+ }
+.footer a:hover{
+text-decoration: underline;
+}
+.footer{
+background-color: rgb(1, 1, 42);;
+}
